@@ -19,7 +19,9 @@ A front end developer is working on a small feature and needs to ensure that the
 - May be overly dependent on automated testing without understanding the results (false positives) or how to fix them. 
 - Wants to understand how the accessible features they put in the code are experienced by the end user. Feels very disconnected from the disabled user. 
 - They often feel they are the only check for accessibility before a feature is shipped. 
+
 ## Content strategist
+
 ### Who they are
 The content strategist is responsible for all the written content within the product, and their goal is to make sure the writing is understandable and appropriate to the product’s audience. They champion plain language and pooh-pooh jargon. They have a lot to contribute to microcopy on buttons, links, alt text for images, and descriptions for graphs and tables. They work with their ux teammates to make sure navigation is clear. 
 
